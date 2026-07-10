@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+*.log
+.codex-dev-pids
+browser-checks/
+backend/uploads/*
+!backend/uploads/.gitkeep

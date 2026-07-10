@@ -1,0 +1,20 @@
+{
+  "name": "local-clothing-shop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local clothing shop MVP — React storefront + admin, Express + MongoDB API, cash on delivery / pickup.",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "seed": "npm --prefix backend run seed",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "lint:frontend": "npm --prefix frontend run lint",
+    "check:backend": "npm --prefix backend run check",
+    "test": "npm run lint:frontend && npm run check:backend && npm run build:frontend",
+    "audit": "npm --prefix backend audit && npm --prefix frontend audit"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
