@@ -54,6 +54,10 @@ The backend, seed script, and password-reset script load it before
 your current IP address and your network must be able to resolve its DNS SRV
 record.
 
+If Node is configured with a broken local DNS proxy, set
+`MONGODB_DNS_SERVERS=1.1.1.1,1.0.0.1` in `backend/.env` (or in your hosting
+environment). This changes DNS only for the Node process, not for the computer.
+
 ## 3. Run the app (two terminals)
 
 ```bash
