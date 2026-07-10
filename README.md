@@ -45,6 +45,15 @@ The API refuses to start with a missing/weak JWT secret, a missing admin passwor
 or the old `admin123` password. On first server start, if no admin exists yet, the
 same bootstrap will run automatically.
 
+### Optional local MongoDB Atlas connection
+
+To use Atlas locally without placing credentials in `backend/.env`, create an
+ignored `atlas-credentials.env` file in the project root with `MONGODB_URI`.
+The backend, seed script, and password-reset script load it before
+`backend/.env`; this file is deliberately ignored by Git. Atlas must permit
+your current IP address and your network must be able to resolve its DNS SRV
+record.
+
 ## 3. Run the app (two terminals)
 
 ```bash

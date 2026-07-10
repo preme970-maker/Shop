@@ -1,4 +1,4 @@
-import "dotenv/config";
+import "./utils/env.js";
 import mongoose from "mongoose";
 import bcrypt from "bcryptjs";
 import { Product } from "./models/Product.js";
